@@ -1,0 +1,10 @@
+25M	/home/suci
+23M	/home/suci/.cache
+20M	/home/suci/.cache/tracker3/files
+20M	/home/suci/.cache/tracker3
+4.1M	/home/suci/.cache/tracker3/files/http%3A%2F%2Ftracker.api.gnome.org%2Fontology%2Fv3%2Ftracker%23FileSystem.db-wal
+3.4M	/home/suci/.cache/tracker3/files/meta.db-wal
+3.0M	/home/suci/.cache/tracker3/files/http%3A%2F%2Ftracker.api.gnome.org%2Fontology%2Fv3%2Ftracker%23Pictures.db-wal
+2.6M	/home/suci/.cache/mesa_shader_cache_db
+2.5M	/home/suci/.cache/tracker3/files/http%3A%2F%2Ftracker.api.gnome.org%2Fontology%2Fv3%2Ftracker%23Documents.db-wal
+1.6M	/home/suci/.cache/tracker3/files/http%3A%2F%2Ftracker.api.gnome.org%2Fontology%2Fv3%2Ftracker%23Video.db-wal
